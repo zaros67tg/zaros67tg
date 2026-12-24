@@ -1,6 +1,6 @@
 # Hey, I'm Viraj 👋
 
-I build at the intersection of **computation, cognition, and bio-inspired AI architectures**. Most of my deep-tech and neural network research lives inside my organization.
+I'm 17 and build at the intersection of **computation, cognition, and bio-inspired AI architectures**. Most of my deep-tech and neural network research lives inside my organization.
 
 ### 🧠 Primary Research Hub
 * **[The Synaptic Logic Initiative](https://github.com/The-Synaptic-Logic-Initiative)**: An independent computational neuroscience portfolio modeling exact biological mechanisms (working memory limits, attentional selection, and synaptic depression).
